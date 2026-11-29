@@ -5,7 +5,7 @@ public class currencyConverterAPI {
         HTTPRequest req = new HTTPRequest();
         
         
-        req.setEndpoint('https://free.currconv.com/api/v7/convert?q=USD_INR&apiKey=606fd653317a2a1ce53e');
+        req.setEndpoint('https://free.currconv.com/api/v7/convert?q=USD_INR&apiKey='apikey'');
         req.setMethod('GET');
         
         HTTPResponse res = h.send(req);
